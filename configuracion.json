@@ -1,6 +1,7 @@
 {
     "nombre_pagina": "prueba",
     "nombre_empresa": "pepe",
+    "url_servidor": "http://127.0.0.1:3000",
     "impresoras_por_area": {
         "facturas": "POS-80"
     },
