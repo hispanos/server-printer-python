@@ -1,0 +1,11 @@
+{
+    "nombre_pagina": "prueba",
+    "nombre_empresa": "pepe",
+    "impresoras_por_area": {
+        "facturas": "POS-80"
+    },
+    "totalizar_comanda": true,
+    "tamano_letra": 34,
+    "copias_comanda": 1,
+    "fecha": "2026-07-04"
+}
